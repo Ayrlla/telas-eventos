@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descubra Eventos</title>
+
+    <!-- Fontes Montserrat (títulos) e Roboto (texto) -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="pagina">
+
+    <!-- TOPO -->
+    <header class="topo">
+        <div class="topo-esquerda">
+            <button class="menu-icone">
+                <img src="img/icone-menu.png" alt="Menu" class="icone-img">
+            </button>
+
+            <div class="titulo-app">
+                <h1>Descubra Eventos</h1>
+                <span class="subtitulo-app">Encontre atividades esportivas em Recife e região</span>
+            </div>
+        </div>
+
+        <button class="home-icone" data-ir-lista>
+            <img src="img/icone-home.png" alt="Início" class="icone-img">
+        </button>
+    </header>
+
+    <main class="conteudo">
+        <nav class="nav-paginas">
+            <button class="btn-nav-pagina ativo" data-ir-lista>Lista de Eventos</button>
+            <button class="btn-nav-pagina" data-ir-detalhe>Detalhe do Evento</button>
+        </nav>
+
+        <!-- ================== S E Ç Ã O   L I S T A ================== -->
+        <section id="secao-lista" class="secao secao-ativa">
+            <button class="btn-principal">Criar Evento</button>
+
+            <input type="text" class="campo-texto" placeholder="Buscar eventos, locais...">
+
+            <select class="campo-select">
+                <option>Todos os Esportes</option>
+                <option>Corrida</option>
+                <option>Ciclismo</option>
+                <option>Triathlon</option>
+            </select>
+
+            <select class="campo-select">
+                <option>Todos os Níveis</option>
+                <option>Iniciante</option>
+                <option>Intermediário</option>
+                <option>Avançado</option>
+            </select>
+
+            <div class="botoes-visualizacao">
+                <button class="btn-visu btn-visu-grade">▦ Grade</button>
+                <button class="btn-visu btn-visu-mapa" data-ir-detalhe>🗺 Mapa</button>
+            </div>
+
+            <section class="lista-eventos">
+                <article class="cartao-evento ativo">
+                    <div class="cartao-imagem">
+                        <img src="img/corrida-marco-zero.jpg" alt="Corrida Matinal - Marco Zero">
+                    </div>
+                    <div class="cartao-conteudo">
+                        <div class="cartao-titulo">Corrida Matinal</div>
+                        <div class="cartao-local">
+                            <span>📍</span>
+                            <span>Marco Zero - Recife Antigo</span>
+                        </div>
+                        <div class="cartao-data">
+                            <span>📅</span>
+                            <span>22/10/2025 às 06:30</span>
+                        </div>
+                        <div class="cartao-rodape">
+                            <button class="btn-secundario" data-ir-detalhe>Ver Detalhes</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="cartao-evento">
+                    <div class="cartao-imagem">
+                        <img src="img/corrida-parque.jpg" alt="Corrida no Parque">
+                    </div>
+                    <div class="cartao-conteudo">
+                        <div class="cartao-titulo">Corrida no Parque</div>
+                        <div class="cartao-local">
+                            <span>📍</span>
+                            <span>Parque da Jaqueira</span>
+                        </div>
+                        <div class="cartao-data">
+                            <span>📅</span>
+                            <span>30/10/2025 às 07:00</span>
+                        </div>
+                        <div class="cartao-rodape">
+                            <button class="btn-secundario" data-ir-detalhe>Ver Detalhes</button>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </section>
+
+        <!-- ================== S E Ç Ã O   D E T A L H E + M A P A ================== -->
+        <section id="secao-detalhe" class="secao">
+            <!-- Barra de busca da tela de detalhe -->
+            <div class="barra-busca">
+                <input type="text" class="campo-texto" placeholder="Buscar empresa ou profissional...">
+            </div>
+
+            <div class="chips-linha">
+                <button class="chip chip-filtro">Maratona ▼</button>
+                <button class="chip chip-ativo">5KM</button>
+                <button class="chip">10KM</button>
+                <button class="chip">42K</button>
+            </div>
+
+            <div class="chips-linha">
+                <button class="chip chip-filtro">Temática: Corrida ▼</button>
+                <button class="chip chip-ativo">Livres</button>
+                <button class="chip">PE</button>
+            </div>
+
+            <div class="layout-detalhe-desktop">
+
+                <article class="cartao-evento-grande">
+                    <div class="conteiner-imagem">
+                        <div class="cartao-imagem">
+                            <img src="img/corrida-marco-zero.jpg" alt="Corrida Matinal - Marco Zero">
+                        </div>
+                        <span class="etiqueta-tipo">Corrida</span>
+                    </div>
+                    <div class="cartao-conteudo">
+                        <h2 class="cartao-titulo">Corrida Matinal</h2>
+                        <div class="cartao-local">
+                            <span>📍</span>
+                            <span>Marco Zero - Recife Antigo</span>
+                        </div>
+                        <p class="cartao-descricao">
+                            Uma corrida leve e comunitária pelas ruas históricas do Recife Antigo.
+                            Ideal para quem busca saúde, conexão e paisagens incríveis.
+                        </p>
+                        <button class="btn-inscricao">Inscreva-se</button>
+                    </div>
+                </article>
+
+                <!-- Bloco do mapa -->
+                <section class="bloco-mapa">
+                    <h2>Mapa</h2>
+                    <div class="area-mapa">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.23161890671!2d-34.87518922401031!3d-8.066149580991079!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ab18a2e2731cd7%3A0x7b4fca72663218b9!2sMarco%20Zero!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </section>
+
+            </div>
+        </section>
+
+    </main>
+
+    <nav class="barra-inferior">
+        <button class="botao-nav-inferior" data-ir-lista>
+            <img src="img/nav-home.png" alt="Início" class="icone-nav">
+            <span>Início</span>
+        </button>
+        <button class="botao-nav-inferior">
+            <img src="img/nav-eventos.png" alt="Eventos" class="icone-nav">
+            <span>Eventos</span>
+        </button>
+        <button class="botao-nav-inferior">
+            <img src="img/nav-alertas.png" alt="Alertas" class="icone-nav">
+            <span>Alertas</span>
+        </button>
+        <button class="botao-nav-inferior">
+            <img src="img/nav-perfil.png" alt="Perfil" class="icone-nav">
+            <span>Perfil</span>
+        </button>
+    </nav>
+
+</div>
+
+<!-- JavaScript simples do simples -->
+<script>
+function mostrarSecao(idSecao) {
+    document.querySelectorAll('.secao').forEach(function(secao) {
+        secao.classList.remove('secao-ativa');
+    });
+    document.getElementById(idSecao).classList.add('secao-ativa');
+
+    document.querySelectorAll('.btn-nav-pagina').forEach(function(botao) {
+        botao.classList.remove('ativo');
+    });
+    if (idSecao === 'secao-lista') {
+        document.querySelectorAll('[data-ir-lista].btn-nav-pagina')[0]?.classList.add('ativo');
+    } else {
+        document.querySelectorAll('[data-ir-detalhe].btn-nav-pagina')[0]?.classList.add('ativo');
+    }
+
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+document.querySelectorAll('[data-ir-lista]').forEach(function(botao) {
+    botao.addEventListener('click', function () {
+        mostrarSecao('secao-lista');
+    });
+});
+
+document.querySelectorAll('[data-ir-detalhe]').forEach(function(botao) {
+    botao.addEventListener('click', function () {
+        mostrarSecao('secao-detalhe');
+    });
+});
+</script>
+
+</body>
+</html>
